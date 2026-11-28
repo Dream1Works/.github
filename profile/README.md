@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/Dream1Works/.github/blob/main/profile/README.ar.md">العربية</a> · <b>English</b> · <a href="https://github.com/Dream1Works/.github/blob/main/profile/README.zh-CN.md">简体中文</a>
+</p>
+
 <div align="center">
 
 <img src="assets/banner.svg" width="100%" alt="Dream1Works: privacy-first apps and tools, made in Saudi Arabia">
