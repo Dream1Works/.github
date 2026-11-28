@@ -68,15 +68,15 @@
 </tr>
 <tr>
   <td width="104" align="center" valign="middle">
-    <a href="https://github.com/2B-4G10/MVT-GUI"><img src="assets/icons/mvt-gui.png" width="80" height="80" alt="MVT GUI"></a>
+    <a href="https://github.com/Dream1Works/Telltrace"><img src="assets/icons/telltrace.png" width="80" height="80" alt="Telltrace"></a>
   </td>
   <td valign="middle">
-    <a href="https://github.com/2B-4G10/MVT-GUI"><b>MVT GUI</b></a><br>
+    <a href="https://github.com/Dream1Works/Telltrace"><b>Telltrace</b></a><br>
     <sub>无需使用终端（Terminal），即可检查 iPhone 和 Android 手机中是否存在已知间谍软件的痕迹。支持 Mac 和 Windows。</sub><br>
-    <a href="https://github.com/2B-4G10/MVT-GUI/releases"><img src="https://raw.githubusercontent.com/2B-4G10/2B-4G10/stats/badge-mvt-gui-latest-release.svg" alt="最新版本"></a>
-    <a href="https://github.com/2B-4G10/MVT-GUI/releases"><img src="https://raw.githubusercontent.com/2B-4G10/2B-4G10/stats/badge-mvt-gui-downloads.svg" alt="下载量"></a>
-    <img src="https://raw.githubusercontent.com/2B-4G10/2B-4G10/stats/badge-mvt-gui-macos.svg" alt="macOS">
-    <img src="https://raw.githubusercontent.com/2B-4G10/2B-4G10/stats/badge-mvt-gui-windows.svg" alt="Windows">
+    <a href="https://github.com/Dream1Works/Telltrace/releases"><img src="https://raw.githubusercontent.com/2B-4G10/2B-4G10/stats/badge-telltrace-latest-release.svg" alt="最新版本"></a>
+    <a href="https://github.com/Dream1Works/Telltrace/releases"><img src="https://raw.githubusercontent.com/2B-4G10/2B-4G10/stats/badge-telltrace-downloads.svg" alt="下载量"></a>
+    <img src="https://raw.githubusercontent.com/2B-4G10/2B-4G10/stats/badge-telltrace-macos.svg" alt="macOS">
+    <img src="https://raw.githubusercontent.com/2B-4G10/2B-4G10/stats/badge-telltrace-windows.svg" alt="Windows">
   </td>
 </tr>
 <tr>
