@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Dream1Works：隐私优先的应用与工具，沙特阿拉伯制造">
+<img src="https://raw.githubusercontent.com/Dream1Works/.github/main/profile/assets/banner.svg" width="100%" alt="Dream1Works：隐私优先的应用与工具，沙特阿拉伯制造">
 
 <br>
 
@@ -20,7 +20,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" height="12" alt="">
+<img src="https://raw.githubusercontent.com/Dream1Works/.github/main/profile/assets/divider.svg" width="100%" height="12" alt="">
 
 ## 🏢 关于我们
 
@@ -34,14 +34,14 @@
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" height="12" alt="">
+<img src="https://raw.githubusercontent.com/Dream1Works/.github/main/profile/assets/divider.svg" width="100%" height="12" alt="">
 
 ## 🚀 我们的应用
 
 <table>
 <tr>
   <td width="104" align="center" valign="middle">
-    <a href="https://github.com/Dream1Works/Re-TeleVIP"><img src="assets/icons/re-televip.png" width="80" height="80" alt="Re: TeleVIP"></a>
+    <a href="https://github.com/Dream1Works/Re-TeleVIP"><img src="https://raw.githubusercontent.com/Dream1Works/.github/main/profile/assets/icons/re-televip.png" width="80" height="80" alt="Re: TeleVIP"></a>
   </td>
   <td valign="middle">
     <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Re: TeleVIP</b></a> &nbsp;<img src="https://raw.githubusercontent.com/2B-4G10/2B-4G10/stats/badge-re-televip-featured.svg" alt="精选"><br>
@@ -55,7 +55,7 @@
 </tr>
 <tr>
   <td width="104" align="center" valign="middle">
-    <a href="https://github.com/2B-4G10/NoLockQS"><img src="assets/icons/nolockqs.png" width="80" height="80" alt="NoLockQS"></a>
+    <a href="https://github.com/2B-4G10/NoLockQS"><img src="https://raw.githubusercontent.com/Dream1Works/.github/main/profile/assets/icons/nolockqs.png" width="80" height="80" alt="NoLockQS"></a>
   </td>
   <td valign="middle">
     <a href="https://github.com/2B-4G10/NoLockQS"><b>NoLockQS</b></a><br>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td width="104" align="center" valign="middle">
-    <a href="https://github.com/Dream1Works/Telltrace"><img src="assets/icons/telltrace.png" width="80" height="80" alt="Telltrace"></a>
+    <a href="https://github.com/Dream1Works/Telltrace"><img src="https://raw.githubusercontent.com/Dream1Works/.github/main/profile/assets/icons/telltrace.png" width="80" height="80" alt="Telltrace"></a>
   </td>
   <td valign="middle">
     <a href="https://github.com/Dream1Works/Telltrace"><b>Telltrace</b></a><br>
@@ -78,7 +78,7 @@
 </tr>
 <tr>
   <td width="104" align="center" valign="middle">
-    <a href="https://fmhub.org"><img src="assets/icons/fmhub.png" width="80" height="80" alt="FMhub"></a>
+    <a href="https://fmhub.org"><img src="https://raw.githubusercontent.com/Dream1Works/.github/main/profile/assets/icons/fmhub.png" width="80" height="80" alt="FMhub"></a>
   </td>
   <td valign="middle">
     <a href="https://fmhub.org"><b>FMhub</b></a> <sub>家庭医学中心</sub><br>
@@ -90,7 +90,7 @@
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" height="12" alt="">
+<img src="https://raw.githubusercontent.com/Dream1Works/.github/main/profile/assets/divider.svg" width="100%" height="12" alt="">
 
 ## 📬 联系我们
 
@@ -101,7 +101,7 @@
 <tr><td>👤 <b>创始人</b></td><td><a href="https://github.com/2B-4G10">Faisal AlDossary</a></td></tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" height="12" alt="">
+<img src="https://raw.githubusercontent.com/Dream1Works/.github/main/profile/assets/divider.svg" width="100%" height="12" alt="">
 
 ## 💛 支持我们
 
@@ -117,6 +117,6 @@
 
 <sub>© 2026 Dream1Works · 沙特阿拉伯制造 🇸🇦</sub>
 
-<img src="assets/footer.svg" width="100%" alt="">
+<img src="https://raw.githubusercontent.com/Dream1Works/.github/main/profile/assets/footer.svg" width="100%" alt="">
 
 </div>
