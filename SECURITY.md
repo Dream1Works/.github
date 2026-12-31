@@ -11,6 +11,8 @@ tab and choose **Report a vulnerability**. For Re: TeleVIP,
 [use this link](https://github.com/Dream1Works/Re-TeleVIP/security/advisories/new).
 Only you and the maintainers can see the report.
 
+For FAMA Compass, email [fmhub1@gmail.com](mailto:fmhub1@gmail.com).
+
 Please include:
 
 - what you found and what someone could do with it
